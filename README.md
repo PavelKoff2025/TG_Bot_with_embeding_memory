@@ -11,6 +11,7 @@
 [![Pinecone](https://img.shields.io/badge/Pinecone-Vector_DB-000000?logo=databricks&logoColor=white)](https://www.pinecone.io/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-embeddings_+_gpt--4o--mini-412991?logo=openai&logoColor=white)](https://openai.com/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.x-2AABEE)](https://docs.aiogram.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [Репозиторий](https://github.com/PavelKoff2025/TG_Bot_with_embeding_memory)
 
@@ -144,3 +145,9 @@ python bot.py
 ## Безопасность
 
 Ключи живут только в `.env` и **не попадают в git**. Для публикации используйте `.env.example`.
+
+---
+
+## Лицензия
+
+MIT. См. [LICENSE](./LICENSE).
